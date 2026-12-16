@@ -6,3 +6,5 @@ metadata:
 data:
   APP_ENV: "production"
   LOG_LEVEL: "INFO"
+
+  #config.yaml
